@@ -14,9 +14,11 @@ h1 {
 body {
   width: 96vw;
   height: 96vh;
+  background: url(./media/gary-scott-YvRTYzkT6Hs-unsplash.jpg) repeat;
 }
 
 #container {
+  background: white;
   width: 70%;
   height: 100%;
   display: flex;
@@ -34,6 +36,7 @@ body {
   flex-grow: 1;
   justify-content: center;
   overflow: hidden;
+  border: white 2px solid;
 }
 
 .title-container {
