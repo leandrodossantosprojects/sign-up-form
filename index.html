@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title></title>
+    <link href="./style.css" rel="stylesheet" />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Zen+Dots&display=swap");
+      @import url("https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+    </style>
+    <style>
+      .zen-dots-regular {
+        font-family: "Zen Dots", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="container">
+      <div id="banner">
+        <div class="title-container">
+          <div id="title-banner">
+            <img src="./media/stars-logo.svg" alt="stars-logo" id="logo" />
+            <h1 class="title zen-dots-regular">Web powers</h1>
+          </div>
+        </div>
+        <p id="image-credit">
+          Photo by
+          <a
+            href="https://unsplash.com/@garyscott_?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+            >Gary Scott</a
+          >
+          on
+          <a
+            href="https://unsplash.com/photos/the-night-sky-with-stars-and-the-milky-YvRTYzkT6Hs?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+            >Unsplash</a
+          >
+        </p>
+      </div>
+      <div id="form-container">
+        <p class="presentation">
+          You want to learn web develop? Sign up and we will give you the tools
+          for it. Adquire te magic powers of web design and wield it to become
+          the almight web developer.
+        </p>
+        <fieldset>
+          <legend>Create account</legend>
+          <div class="form-input">
+            <label for="first-name"
+              >First name<span class="required">*</span></label
+            >
+            <input
+              type="text"
+              id="first-name"
+              name="first-name"
+              required
+              placeholder="John"
+            />
+          </div>
+          <div class="form-input">
+            <label for="last-name">Last name</label>
+            <input
+              type="text"
+              id="last-name"
+              name="last-name"
+              placeholder="Doe"
+            />
+          </div>
+          <div class="form-input">
+            <label for="email">Email<span class="required">*</span></label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="user@email.com"
+              required
+            />
+          </div>
+          <div class="form-input">
+            <label for="phone">Phone number</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              pattern="[0-9]{2}-[0-9]{4}-[0-9]{4}"
+              placeholder="11-2233-4455"
+            />
+          </div>
+          <div class="form-input">
+            <label for="password"
+              >Password<span class="required">*</span></label
+            >
+            <input type="password" id="password" name="password" required />
+          </div>
+          <div class="form-input">
+            <label for="pass-ver"
+              >Confirm password<span class="required">*</span></label
+            >
+            <input type="password" id="pass-ver" required />
+          </div>
+          <div id="form-footer">
+            <p><span class="required">*</span>Required</p>
+          </div>
+        </fieldset>
+        <button type="submit">Sign up</button>
+        <p class="login">You have an account? <a href="">Log in</a> here.</p>
+      </div>
+    </div>
+  </body>
+</html>
